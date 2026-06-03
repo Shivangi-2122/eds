@@ -1,0 +1,26 @@
+{
+  "variantName": "cards-casestudy",
+  "blockType": "cards",
+  "source": "figma",
+  "figmaNodeId": "3492:10131",
+  "figmaFileKey": "HC3svzYPbedANQKUQ7a5xY",
+  "characteristics": {
+    "colorScheme": "light",
+    "density": "spacious",
+    "purpose": "case-study",
+    "imagePattern": "large",
+    "contentPattern": {
+      "structure": "image-top-body-bottom",
+      "buttonCount": 1,
+      "imageCount": 1,
+      "headingCount": 4,
+      "listCount": 1
+    }
+  },
+  "usage": {
+    "pagesUsing": ["casestudy"],
+    "reuseCount": 1,
+    "lastUsed": "2026-06-03T07:20:00.000Z"
+  },
+  "createdAt": "2026-06-03T07:20:00.000Z"
+}

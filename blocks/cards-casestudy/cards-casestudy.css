@@ -1,0 +1,154 @@
+@import url('cards-casestudy-tokens.css');
+
+.cards-casestudy > ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: var(--cards-casestudy-gap);
+}
+
+.cards-casestudy > ul > li {
+  background-color: var(--cards-casestudy-card-background);
+  border-radius: var(--cards-casestudy-card-border-radius);
+  box-shadow: var(--cards-casestudy-card-shadow);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.cards-casestudy .cards-casestudy-card-image {
+  line-height: 0;
+  padding: var(--cards-casestudy-card-padding);
+  padding-bottom: 0;
+}
+
+.cards-casestudy .cards-casestudy-card-image picture img {
+  width: 100%;
+  height: var(--cards-casestudy-image-height);
+  object-fit: cover;
+  border-radius: var(--cards-casestudy-image-border-radius);
+}
+
+.cards-casestudy .cards-casestudy-card-body {
+  padding: var(--cards-casestudy-card-padding);
+  display: flex;
+  flex-direction: column;
+  gap: var(--cards-casestudy-content-gap);
+  flex: 1;
+}
+
+/* Tag/Badge */
+.cards-casestudy .cards-casestudy-card-body .badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: fit-content;
+  background: var(--cards-casestudy-tag-background);
+  color: var(--cards-casestudy-tag-color);
+  font-family: var(--cards-casestudy-tag-font-family, 'Inter', sans-serif);
+  font-size: var(--cards-casestudy-tag-font-size);
+  font-weight: var(--cards-casestudy-tag-font-weight);
+  line-height: var(--cards-casestudy-tag-line-height);
+  padding: var(--cards-casestudy-tag-padding-y) var(--cards-casestudy-tag-padding-x);
+  border-radius: var(--cards-casestudy-tag-border-radius);
+}
+
+/* Title */
+.cards-casestudy .cards-casestudy-card-body h3 {
+  font-family: var(--cards-casestudy-title-font-family);
+  font-size: var(--cards-casestudy-title-font-size);
+  font-weight: var(--cards-casestudy-title-font-weight);
+  line-height: var(--cards-casestudy-title-line-height);
+  color: var(--cards-casestudy-title-color);
+  margin: 0;
+}
+
+/* Subtitle/Category */
+.cards-casestudy .cards-casestudy-card-body .subtitle {
+  font-family: var(--cards-casestudy-subtitle-font-family);
+  font-size: var(--cards-casestudy-subtitle-font-size);
+  font-weight: var(--cards-casestudy-subtitle-font-weight);
+  line-height: var(--cards-casestudy-subtitle-line-height);
+  color: var(--cards-casestudy-subtitle-color);
+  margin-top: calc(-1 * var(--cards-casestudy-content-gap) + var(--cards-casestudy-title-subtitle-gap));
+}
+
+/* Section headings (CHALLENGE, HOW WE HELPED, BENEFITS) */
+.cards-casestudy .cards-casestudy-card-body h4 {
+  font-family: var(--cards-casestudy-section-heading-font-family);
+  font-size: var(--cards-casestudy-section-heading-font-size);
+  font-weight: var(--cards-casestudy-section-heading-font-weight);
+  line-height: var(--cards-casestudy-section-heading-line-height);
+  color: var(--cards-casestudy-section-heading-color);
+  text-transform: var(--cards-casestudy-section-heading-text-transform);
+  margin: 0 0 var(--cards-casestudy-sections-inner-gap) 0;
+}
+
+/* Body text */
+.cards-casestudy .cards-casestudy-card-body p {
+  font-family: var(--cards-casestudy-body-font-family);
+  font-size: var(--cards-casestudy-body-font-size);
+  font-weight: var(--cards-casestudy-body-font-weight);
+  line-height: var(--cards-casestudy-body-line-height);
+  color: var(--cards-casestudy-body-color);
+  margin: 0;
+}
+
+/* Benefits list */
+.cards-casestudy .cards-casestudy-card-body ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  padding-top: var(--cards-casestudy-benefits-padding-y);
+  border-top: 1px solid var(--cards-casestudy-benefits-border-color);
+  display: flex;
+  flex-direction: column;
+  gap: var(--cards-casestudy-benefits-gap);
+}
+
+.cards-casestudy .cards-casestudy-card-body ul li {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--cards-casestudy-button-gap);
+  font-family: var(--cards-casestudy-body-font-family);
+  font-size: var(--cards-casestudy-benefits-font-size);
+  line-height: var(--cards-casestudy-benefits-line-height);
+  color: var(--cards-casestudy-benefits-color);
+}
+
+.cards-casestudy .cards-casestudy-card-body ul li::before {
+  content: '';
+  display: inline-block;
+  width: var(--cards-casestudy-benefits-icon-size);
+  height: var(--cards-casestudy-benefits-icon-size);
+  min-width: var(--cards-casestudy-benefits-icon-size);
+  background: url('/icons/check-circle.svg') no-repeat center;
+  background-size: contain;
+  margin-top: 2px;
+}
+
+/* CTA Button */
+.cards-casestudy .cards-casestudy-card-body p:last-child a {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--cards-casestudy-button-gap);
+  font-family: var(--cards-casestudy-button-font-family);
+  font-size: var(--cards-casestudy-button-font-size);
+  font-weight: var(--cards-casestudy-button-font-weight);
+  line-height: var(--cards-casestudy-button-line-height);
+  color: var(--cards-casestudy-button-color);
+  background: var(--cards-casestudy-button-background);
+  border: var(--cards-casestudy-button-border-width) solid var(--cards-casestudy-button-border-color);
+  border-radius: var(--cards-casestudy-button-border-radius);
+  padding: var(--cards-casestudy-button-padding-y) var(--cards-casestudy-button-padding-x);
+  text-decoration: none;
+  cursor: pointer;
+  margin-top: auto;
+}
+
+.cards-casestudy .cards-casestudy-card-body p:last-child a:hover {
+  background: var(--cards-casestudy-button-color);
+  color: var(--cards-casestudy-button-background);
+}

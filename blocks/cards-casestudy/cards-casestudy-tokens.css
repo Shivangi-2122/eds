@@ -1,0 +1,90 @@
+/* Component tokens for cards-casestudy - extracted from Figma node 3492:10131 */
+
+.cards-casestudy {
+  /* ===== LAYOUT & DIMENSIONS ===== */
+  --cards-casestudy-card-width: 302px;
+  --cards-casestudy-card-padding: 24px;
+  --cards-casestudy-gap: 24px;
+  --cards-casestudy-content-gap: 24px;
+  --cards-casestudy-section-gap: 32px;
+
+  /* ===== CONTAINER COLORS ===== */
+  --cards-casestudy-background: #fff;
+  --cards-casestudy-card-background: #fff;
+
+  /* ===== IMAGE ===== */
+  --cards-casestudy-image-border-radius: 8px;
+  --cards-casestudy-image-height: 130px;
+
+  /* ===== TAG/BADGE ===== */
+  --cards-casestudy-tag-background: #2563eb;
+  --cards-casestudy-tag-color: #fff;
+  --cards-casestudy-tag-font-size: 10px;
+  --cards-casestudy-tag-line-height: 12px;
+  --cards-casestudy-tag-font-weight: 500;
+  --cards-casestudy-tag-padding-x: 16px;
+  --cards-casestudy-tag-padding-y: 4px;
+  --cards-casestudy-tag-border-radius: 9999px;
+
+  /* ===== TYPOGRAPHY - TITLE ===== */
+  --cards-casestudy-title-font-family: 'Inter', sans-serif;
+  --cards-casestudy-title-font-size: 22px;
+  --cards-casestudy-title-font-weight: 600;
+  --cards-casestudy-title-line-height: 27px;
+  --cards-casestudy-title-color: #000;
+
+  /* ===== TYPOGRAPHY - SUBTITLE/CATEGORY ===== */
+  --cards-casestudy-subtitle-font-family: 'Inter', sans-serif;
+  --cards-casestudy-subtitle-font-size: 14px;
+  --cards-casestudy-subtitle-font-weight: 400;
+  --cards-casestudy-subtitle-line-height: 17px;
+  --cards-casestudy-subtitle-color: #6e78a1;
+
+  /* ===== TYPOGRAPHY - SECTION HEADINGS ===== */
+  --cards-casestudy-section-heading-font-family: 'Inter', sans-serif;
+  --cards-casestudy-section-heading-font-size: 14px;
+  --cards-casestudy-section-heading-font-weight: 600;
+  --cards-casestudy-section-heading-line-height: 23px;
+  --cards-casestudy-section-heading-color: #000;
+  --cards-casestudy-section-heading-text-transform: uppercase;
+
+  /* ===== TYPOGRAPHY - BODY ===== */
+  --cards-casestudy-body-font-family: 'Inter', sans-serif;
+  --cards-casestudy-body-font-size: 14px;
+  --cards-casestudy-body-font-weight: 400;
+  --cards-casestudy-body-line-height: 23px;
+  --cards-casestudy-body-color: #717182;
+
+  /* ===== BENEFITS LIST ===== */
+  --cards-casestudy-benefits-font-size: 14px;
+  --cards-casestudy-benefits-line-height: 20px;
+  --cards-casestudy-benefits-color: #717182;
+  --cards-casestudy-benefits-gap: 8px;
+  --cards-casestudy-benefits-icon-size: 20px;
+  --cards-casestudy-benefits-border-color: #afafaf;
+  --cards-casestudy-benefits-padding-y: 20px;
+
+  /* ===== BUTTON/CTA ===== */
+  --cards-casestudy-button-font-family: 'Inter', sans-serif;
+  --cards-casestudy-button-font-size: 14px;
+  --cards-casestudy-button-font-weight: 700;
+  --cards-casestudy-button-line-height: 17px;
+  --cards-casestudy-button-color: #1348bc;
+  --cards-casestudy-button-background: #fff;
+  --cards-casestudy-button-border-color: #1348bc;
+  --cards-casestudy-button-border-width: 1px;
+  --cards-casestudy-button-border-radius: 10px;
+  --cards-casestudy-button-padding-x: 12px;
+  --cards-casestudy-button-padding-y: 8px;
+  --cards-casestudy-button-gap: 8px;
+
+  /* ===== BORDERS & SHADOWS ===== */
+  --cards-casestudy-card-border: none;
+  --cards-casestudy-card-border-radius: 0;
+  --cards-casestudy-card-shadow: 0 2px 8px rgb(0 0 0 / 8%);
+
+  /* ===== SPACING ===== */
+  --cards-casestudy-title-subtitle-gap: 8px;
+  --cards-casestudy-sections-inner-gap: 8px;
+  --cards-casestudy-sections-between-gap: 37px;
+}
